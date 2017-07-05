@@ -2,7 +2,7 @@
 
 Building should be as simple as opening `CodeContracts.sln` and selecting Build Solution from the Build menu.
 
-It is recommended that Express editions of Visual Studio not be used but that should not be a problem for most as a Community edition has recently been released that is similar to Professional without the price tag.
+Visual Studio 2013 is the only version that is supported as a build environment for Code Contracts. It is recommended that Express editions of Visual Studio not be used but that should not be a problem for most as a Community edition is similar to Professional without the price tag.
 
 Note that a few projects within the solution have special requirements and may not load correctly, this should not interfere with your ability to contribute.
 
